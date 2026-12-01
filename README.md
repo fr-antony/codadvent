@@ -1,7 +1,7 @@
 # Codadvent
 
-- [x] Day 00
-- [ ] Day 01
+- [x] Day 00 - TypeScript
+- [x] Day 01 - Rust
 - [ ] Day 02
 - [ ] Day 03
 - [ ] Day 04
