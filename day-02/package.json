@@ -1,0 +1,16 @@
+{
+  "name": "enfants",
+  "version": "1.0.0",
+  "description": "Chapitre 2 — Le registre corrompu",
+  "dependencies": {
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "jest": "^29.4.6",
+    "ts-jest": "^29.4.6",
+    "@types/jest": "^29.4.6"
+  },
+  "scripts": {
+    "test": "jest"
+  }
+}
