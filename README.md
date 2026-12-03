@@ -3,7 +3,7 @@
 - [x] Day 00 - TypeScript
 - [x] Day 01 - Rust
 - [x] Day 02 - TypeScript
-- [ ] Day 03
+- [x] Day 03 - Shell
 - [ ] Day 04
 - [ ] Day 05
 - [ ] Day 06
