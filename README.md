@@ -5,9 +5,9 @@
 - [x] Day 02 - TypeScript
 - [x] Day 03 - Shell
 - [x] Day 04 - Rust
-- [ ] Day 05
-- [ ] Day 06
-- [ ] Day 07
+- [ ] Day 05 - 
+- [ ] Day 06 - 
+- [x] Day 07 - TypeScript
 - [ ] Day 08
 - [ ] Day 09
 - [ ] Day 10
