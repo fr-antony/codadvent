@@ -8,7 +8,7 @@
 - [x] Day 05 - SQL
 - [ ] Day 06 - Give Up
 - [x] Day 07 - TypeScript
-- [ ] Day 08
+- [x] Day 08 - Markdown
 - [ ] Day 09
 - [ ] Day 10
 - [ ] Day 11
