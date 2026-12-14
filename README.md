@@ -6,7 +6,7 @@
 - [x] Day 03 - Shell
 - [x] Day 04 - Rust
 - [x] Day 05 - SQL
-- [ ] Day 06 - 
+- [ ] Day 06 - Give Up
 - [x] Day 07 - TypeScript
 - [ ] Day 08
 - [ ] Day 09
