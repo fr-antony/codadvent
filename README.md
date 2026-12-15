@@ -9,7 +9,7 @@
 - [ ] Day 06 - Give Up
 - [x] Day 07 - TypeScript
 - [x] Day 08 - Markdown
-- [ ] Day 09
+- [x] Day 09 - Rust
 - [ ] Day 10
 - [ ] Day 11
 - [ ] Day 12
