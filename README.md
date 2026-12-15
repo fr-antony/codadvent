@@ -12,7 +12,7 @@
 - [x] Day 09 - Rust
 - [x] Day 10 - Shell
 - [x] Day 11 - TypeScript
-- [ ] Day 12
+- [x] Day 12 - HTML / CSS / JS
 - [ ] Day 13
 - [ ] Day 14
 - [ ] Day 15

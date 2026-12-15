@@ -1,0 +1,85 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background-color: #09090b;
+	background-image:
+		radial-gradient(circle at 50% 25%, rgba(220, 38, 38, 0.18) 0%, rgba(9, 9, 11, 0.95) 65%),
+		repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.015) 0px, rgba(255, 255, 255, 0.015) 1px, transparent 1px, transparent 3px);
+	color: #f4f4f5;
+	font-family: 'Inter', sans-serif;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	overflow-x: hidden;
+}
+
+/* Header façon Coda */
+header {
+	width: 100%;
+	text-align: center;
+	padding-top: 24px;
+}
+
+.logo {
+	font-size: 1.8rem;
+	font-weight: 700;
+	letter-spacing: -1px;
+	color: #ffffff;
+	margin-bottom: 18px;
+}
+
+.logo span {
+	color: #a3e635; /* Le petit underscore vert de Coda */
+}
+
+.neon-line {
+	height: 1px;
+	width: 100%;
+	background: linear-gradient(90deg, transparent, #ef4444, transparent);
+	box-shadow: 0 0 12px #ef4444;
+}
+
+/* Contenu principal */
+main {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 40px 20px;
+	text-align: center;
+	max-width: 700px;
+}
+
+.neon-title {
+	font-family: 'Anton', sans-serif;
+	font-size: clamp(5rem, 15vw, 8.5rem);
+	color: #ff3b3b;
+	letter-spacing: 6px;
+	line-height: 1;
+	text-shadow:
+		0 0 15px rgba(255, 59, 59, 0.7),
+		0 0 35px rgba(220, 38, 38, 0.5);
+	margin-bottom: 10px;
+}
+
+.subtitle {
+	font-family: 'Anton', sans-serif;
+	font-size: 1.4rem;
+	letter-spacing: 4px;
+	color: #ffffff;
+	text-transform: uppercase;
+	margin-bottom: 20px;
+}
+
+.description {
+	color: #a1a1aa;
+	font-size: 0.95rem;
+	line-height: 1.6;
+	margin-bottom: 35px;
+}
