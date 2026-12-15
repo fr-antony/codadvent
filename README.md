@@ -11,7 +11,7 @@
 - [x] Day 08 - Markdown
 - [x] Day 09 - Rust
 - [x] Day 10 - Shell
-- [ ] Day 11
+- [x] Day 11 - TypeScript
 - [ ] Day 12
 - [ ] Day 13
 - [ ] Day 14
