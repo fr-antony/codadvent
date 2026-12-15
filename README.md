@@ -10,7 +10,7 @@
 - [x] Day 07 - TypeScript
 - [x] Day 08 - Markdown
 - [x] Day 09 - Rust
-- [ ] Day 10 - Shell
+- [x] Day 10 - Shell
 - [ ] Day 11
 - [ ] Day 12
 - [ ] Day 13
